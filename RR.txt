@@ -1,0 +1,16 @@
+processes
+3
+burstTime
+24
+3
+3
+ArrivalTime
+0
+1
+2
+q
+4
+Priority
+3
+1
+4
